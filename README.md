@@ -9,7 +9,7 @@
     <a href="https://t.me/minou205"><img src="https://img.shields.io/badge/-Telegram-f5e0dc?style=for-the-badge&logo=telegram&logoColor=27A0D9" alt="Telegram"/></a>
     <a href="https://discord.gg/minou._52."><img src="https://img.shields.io/badge/-Discord-f2cdcd?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/></a>
     <a href="https://instagram.com/its_minou205"><img src="https://img.shields.io/badge/-Instagram-f5e0dc?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/></a>
-    <a href="https://www.kaggle.com/dimflix/"><img src="https://img.shields.io/badge/-Kaggle-cba6f7?style=for-the-badge&logo=kaggle&logoColor=5F66E6" alt="Kaggle"/></a>
+    <a href="https://www.kaggle.com/medelaminebouzidi"><img src="https://img.shields.io/badge/-Kaggle-cba6f7?style=for-the-badge&logo=kaggle&logoColor=5F66E6" alt="Kaggle"/></a>
 </div>
 
 ## 👻 About Me...
