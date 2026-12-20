@@ -13,7 +13,7 @@
 </div>
 
 ## 👻 About Me...
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=minou205&data=followers,repositories,commits&theme=dark)](https://github.com/minou205/github-widgetbox)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=minou205&data=followers,repositories,commits&theme=dark)](https://github.com/m1nou05/github-widgetbox)
 
 I am a **Designer, AI Engineer, Full-Stack Developer, Game Developer, and Video Editor** with a strong focus on creativity, innovation, and building impactful digital experiences.
 
